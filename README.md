@@ -7,7 +7,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&height=40&lines=Building+distributed+web+architectures;Managing+self-hosted+bare-metal+clusters;Low-level+game+runtime+scripting;Shipping+native+iOS+%26+Android+apps;Automating+complex+deployment+pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&height=40&lines=Building+distributed+web+architectures;Managing+self-hosted+bare-metal+clusters;Running+k3s+with+GitOps+via+Argo+CD;Low-level+game+runtime+scripting;Shipping+native+iOS+%26+Android+apps;Automating+complex+deployment+pipelines" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -15,21 +15,21 @@
 <!-- STATUS PILLS -->
 <p align="center">
   <img src="https://img.shields.io/badge/FOCUS-HIGH--PERFORMANCE%20BACKENDS-00F0FF?style=for-the-badge&logoColor=000&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/HOMELAB-BARE%20METAL%20INFRASTRUCTURE-FF0055?style=for-the-badge&logoColor=fff&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/HOMELAB-PROXMOX%20%E2%80%A2%20K3S%20%E2%80%A2%20GITOPS-FF0055?style=for-the-badge&logoColor=fff&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/LOCATION-ZÜRICH%20%5BCH%5D-39FF14?style=for-the-badge&logoColor=000&labelColor=0d1117" />
 </p>
 
 <br/>
 
 <!-- SYSTEM SPECS TERMINAL (Statt Tabelle) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=4000&pause=1000&color=00F0FF&background=0d1117&center=false&vCenter=true&multiline=true&width=780&height=180&lines=%24+neofetch+--stdout;HOST%3A+Bare-Metal+Private+Cluster+%7C+Mini-ITX+Node;OS%3A+Linux+x86_64+%7C+Containerized+Ecosystem;SERVICES%3A+Docker+%E2%80%A2+Portainer+%E2%80%A2+Reverse+Proxy+%E2%80%A2+Storage;DATABASE%3A+PostgreSQL+%E2%80%A2+Prisma+ORM+%E2%80%A2+MySQL+%E2%80%A2+TiDB;STACK%3A+NodeJS+%E2%80%A2+TypeScript+%E2%80%A2+Kotlin+%E2%80%A2+Swift+%E2%80%A2+Lua;STATUS%3A+All+Daemons+Operational+%5BOK%5D" width="95%" alt="Terminal Specs" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=4000&pause=1000&color=00F0FF&background=0d1117&center=false&vCenter=true&multiline=true&width=780&height=205&lines=%24+neofetch+--stdout;HOST%3A+Proxmox+VE+Cluster+%7C+10-Inch+Mini-Rack;OS%3A+Linux+x86_64+%7C+Containerized+Ecosystem;SERVICES%3A+Docker+%E2%80%A2+k3s+%E2%80%A2+Argo+CD+%E2%80%A2+Reverse+Proxy+%E2%80%A2+Storage;OBSERVABILITY%3A+Prometheus+%E2%80%A2+Grafana+%E2%80%A2+Uptime+Kuma;DATABASE%3A+PostgreSQL+%E2%80%A2+Prisma+ORM+%E2%80%A2+MySQL+%E2%80%A2+TiDB;STACK%3A+NodeJS+%E2%80%A2+TypeScript+%E2%80%A2+Kotlin+%E2%80%A2+Swift+%E2%80%A2+Lua;STATUS%3A+All+Daemons+Operational+%5BOK%5D" width="95%" alt="Terminal Specs" />
 
 <br/><br/>
 
 <h3>TECH STACK & TOOLING</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,kotlin,swift,androidstudio,prisma,postgres,mysql,lua,docker,linux,git,github,vscode,figma,postman,bash&perline=9&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,kotlin,swift,androidstudio,prisma,postgres,mysql,lua,docker,kubernetes,grafana,prometheus,linux,git,github,vscode,figma,postman,bash&perline=7&theme=dark" />
 </p>
 
 <br/><br/>
